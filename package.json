@@ -1,0 +1,30 @@
+{
+  "name": "elidli-xianxia-splat",
+  "version": "1.0.0",
+  "description": "把单张仙侠施法图做成实时可环绕的 3D 高斯泼溅场景，并叠加流光 / 光粒 / 电蛇 / 漩涡特效",
+  "type": "module",
+  "license": "MIT",
+  "author": "litany-lty",
+  "keywords": [
+    "gaussian-splatting",
+    "3dgs",
+    "spark",
+    "threejs",
+    "depth-anything",
+    "webgl"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "assets:copy": "mkdir -p public/assets && cp assets/scene.splat assets/flow_energy.splat assets/vortex.splat assets/vortex_plane.json public/assets/",
+    "capture": "node capture.mjs",
+    "verify": "python3 verify_geometry.py"
+  },
+  "dependencies": {
+    "@sparkjsdev/spark": "^2.4.0",
+    "puppeteer-core": "^26.0.0",
+    "three": "^0.187.0",
+    "vite": "^8.4.2"
+  }
+}

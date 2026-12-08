@@ -1,0 +1,23 @@
+# 依赖与构建产物
+node_modules/
+dist/
+
+# 抓帧与调试产物（一次全量抓帧 3.3 GB）
+frames/
+q/
+
+# 泼溅资产与管线中间产物：体积大（scene.splat 92 MB / depth_v2.npy 67 MB），
+# 挂在 GitHub Release 上，克隆后按 README「快速开始」下载到 assets/ 再 npm run assets:copy
+assets/*.splat
+assets/*.npy
+assets/dbg_*
+assets/*.png
+public/assets/
+
+# 成片同样挂在 Release 上
+*.mp4
+# 关键帧拼版已转成 docs/keyframes.jpg，不需要再留 PNG
+keyframes*.png
+
+.DS_Store
+*.log
