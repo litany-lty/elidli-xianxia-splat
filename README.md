@@ -223,7 +223,7 @@ python3 verify_geometry.py q/nofx_raw > verify_report_fx.txt           # 原始�
 
 ## License
 
-[MIT](LICENSE) © 2026 litany-lty
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 litany-lty
 
 源图 `xianxia-casting-spell.jpg` 由 MiniMax 图像模型生成。
 
